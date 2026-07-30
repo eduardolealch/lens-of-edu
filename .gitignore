@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
+
+# JetBrains IDE
+.idea/
+
+# Logs
+*.log
