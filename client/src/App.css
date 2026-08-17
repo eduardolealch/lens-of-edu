@@ -1,0 +1,313 @@
+/* =========================================================
+   GENERAL PAGE LAYOUT
+   Applies to the main content and all sections
+   ========================================================= */
+
+/* Keep the main page centered and prevent it from getting too wide */
+main {
+    /* Use 90% of the screen, but never go wider than 1100px */
+    width: min(1100px, 90%);
+
+    /* 0 = no vertical margin, auto = center left/right */
+    margin: 0 auto;
+}
+
+/* Give every section vertical breathing room */
+section {
+    padding: 4rem 0;
+}
+
+/* Add a divider when one section comes directly after another section */
+section + section {
+    border-top: 1px solid #d8d2c8;
+}
+
+/* ================= END GENERAL PAGE LAYOUT ================= */
+
+
+
+/* =========================================================
+   HEADER + NAVIGATION
+   Controls the Lens of Edu logo/title and navigation links
+   ========================================================= */
+
+header {
+    /* Slightly wider than the main content */
+    width: min(1200px, 92%);
+    margin: 0 auto;
+    padding: 2rem 0;
+
+    /* Put the h1 and nav next to each other */
+    display: flex;
+
+    /* Push h1 to one side and nav to the other */
+    justify-content: space-between;
+
+    /* Line up h1 and nav vertically */
+    align-items: center;
+
+    /* Subtle line separating header from page content */
+    border-bottom: 1px solid #d8d2c8;
+}
+
+/* Only target the h1 that is inside the header */
+header h1 {
+    margin: 0;
+    font-size: 1.25rem;
+
+    /* Add a little space between the letters */
+    letter-spacing: 0.08em;
+
+    /* LENS OF EDU instead of Lens of Edu */
+    text-transform: uppercase;
+}
+
+/* Navigation contains all of our React Router links */
+nav {
+    /* Put all navigation links next to each other */
+    display: flex;
+
+    /* Add space between each link */
+    gap: 1.5rem;
+}
+
+/* Style the individual links inside the nav */
+nav a {
+    font-size: 0.85rem;
+}
+
+/* ================= END HEADER + NAVIGATION ================= */
+
+
+
+/* =========================================================
+   HOME PAGE — HERO
+   Controls the large opening Lens of Edu section
+   ========================================================= */
+
+.hero {
+    /* Hero takes at least 70% of the visible browser height */
+    min-height: 70vh;
+
+    /* Use flex so we can control the position of its children */
+    display: flex;
+
+    /* Stack h1 and paragraphs vertically instead of side by side */
+    flex-direction: column;
+
+    /* Center the group vertically inside the hero */
+    justify-content: center;
+}
+
+/* Main Lens of Edu hero title */
+.hero h1 {
+    /* Responsive size: minimum 3rem, preferred 7vw, maximum 6rem */
+    font-size: clamp(3rem, 7vw, 6rem);
+
+    line-height: 0.95;
+    max-width: 800px;
+    margin: 0 0 1.5rem;
+}
+
+/* Paragraphs inside the hero */
+.hero p {
+    max-width: 600px;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* ================= END HOME PAGE — HERO ================= */
+
+
+
+/* =========================================================
+   CONTENT CARDS
+   Reusable style currently used for Featured Journey + Journal
+   ========================================================= */
+
+.content-card {
+    padding: 5rem 0;
+}
+
+/* Small label: FEATURED JOURNEY / FROM THE JOURNAL */
+.content-card h2 {
+    margin: 0 0 1rem;
+
+    /* Use sans-serif here to contrast with the editorial title */
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+/* Large story/article title */
+.content-card h3 {
+    max-width: 750px;
+    margin: 0 0 1.5rem;
+
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    line-height: 1.05;
+}
+
+/* Description underneath the title */
+.content-card p {
+    max-width: 650px;
+    margin: 0;
+
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+/* ================= END CONTENT CARDS ================= */
+
+/* =========================================================
+   PHOTOGRAPHY
+   Controls the photography section and its reusable cards
+   ========================================================= */
+
+.photography-section h2 {
+    margin: 0 0 1rem;
+    font-size: 2rem;
+}
+
+.photography-section > p {
+    max-width: 650px;
+    margin: 0 0 2.5rem;
+
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+
+/* Put photography cards next to each other */
+.photography-grid {
+    display: grid;
+
+    /* Create 3 equal columns */
+    grid-template-columns: repeat(3, 1fr);
+
+    /* Space between cards */
+    gap: 1.5rem;
+}
+
+
+/* Individual reusable photography card */
+.photo-card {
+    min-height: 220px;
+    padding: 1.5rem;
+
+    /* Temporary visual card until real images are added */
+    background-color: #ebe5da;
+
+    display: flex;
+    align-items: flex-end;
+}
+
+
+/* Location name inside the photography card */
+.photo-card p {
+    margin: 0;
+
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.5rem;
+}
+
+/* ================= END PHOTOGRAPHY ================= */
+
+/* =========================================================
+   FEATURED PROJECT
+   Controls the featured project section (San Carlos Cacao)
+   ========================================================= */
+
+.featured-project {
+    padding: 5rem 0;
+}
+
+/* Small section label */
+.featured-project h2 {
+    margin: 0 0 1rem;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+/* Main project name */
+.featured-project h3 {
+    max-width: 750px;
+    margin: 0 0 1.5rem;
+
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    line-height: 1.05;
+}
+
+/* Project idea / process */
+.featured-project p {
+    max-width: 700px;
+    margin: 0;
+
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+/* ================= END FEATURED PROJECT ================= */
+
+/* =========================================================
+   FOOTER
+   Controls the bottom section of the website
+   ========================================================= */
+
+footer {
+    width: min(1200px, 92%);
+    margin: 0 auto;
+    padding: 2rem 0;
+
+    border-top: 1px solid #d8d2c8;
+}
+
+footer p {
+    margin: 0;
+
+    font-size: 0.8rem;
+    letter-spacing: 0.04em;
+}
+
+/* ================= END FOOTER ================= */
+
+/* =========================================================
+   MOBILE / RESPONSIVE
+   These rules apply when the screen is 768px wide or smaller
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        /* Stack the title and navigation vertically */
+        flex-direction: column;
+
+        /* Align them to the left instead of centered */
+        align-items: flex-start;
+
+        gap: 1.5rem;
+    }
+
+    nav {
+        /* Allow links to move to another line if they run out of space */
+        flex-wrap: wrap;
+
+        gap: 0.75rem 1rem;
+    }
+
+    .photography-grid {
+        /* On mobile, change from 3 columns to 1 */
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* ================= END MOBILE / RESPONSIVE ================= */
+

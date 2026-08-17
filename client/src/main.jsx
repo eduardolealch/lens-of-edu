@@ -4,6 +4,10 @@ import { StrictMode } from 'react'
 // Import createRoot to connect React to the HTML page
 import { createRoot } from 'react-dom/client'
 
+// Import BrowserRouter so React can keep track of the URL
+// Guayaco: "Oe React, mira la dirección para saber dónde estamos"
+import { BrowserRouter} from "react-router-dom"
+
 // Import the general styles for the website
 import './index.css'
 
@@ -18,9 +22,12 @@ createRoot(document.getElementById('root')).render(
     // Helps detect problems during development
     <StrictMode>
 
-        {/* Load our App inside the root */}
-        {/* Guayaco: "Aquí mete Lens of Edu" */}
-        <App />
+        {/* Give the whole App access to routing */}
+        <BrowserRouter>
+            {/* Load our App inside the root */}
+            {/* Guayaco: "Aquí mete Lens of Edu" */}
+            <App />
+        </BrowserRouter>
 
     </StrictMode>,
 )
