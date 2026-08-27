@@ -15,6 +15,9 @@ const cors = require('cors');
 // Import the project routes
 const projectRoutes = require('./routes/projects');
 
+// Import the Journal routes
+const journalRoutes = require('./routes/journal');
+
 // Create the Express application
 const app = express();
 
@@ -26,6 +29,9 @@ app.use(express.json());
 
 // Send all /api/projects requests to the project router
 app.use('/api/projects', projectRoutes);
+
+// Send all /api/journal requests to the Journal router
+app.use('/api/journal', journalRoutes);
 
 // Health route used to check that the API is working
 // Guayaco: "Oe API, ¿estás vivo?"
