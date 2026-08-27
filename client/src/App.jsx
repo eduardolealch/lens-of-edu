@@ -13,8 +13,10 @@ import Journey from './pages/Journey.jsx'
 import Projects from './pages/Projects.jsx'
 import Photography from './pages/Photography.jsx'
 import Journal from './pages/Journal.jsx'
+import JournalStory from './pages/JournalStory.jsx'
 import Guides from './pages/Guides.jsx'
 import Contact from './pages/Contact.jsx'
+
 
 // Styles
 import './App.css'
@@ -52,6 +54,7 @@ function App() {
                 <Route path="/projects" element={<Projects />}/>
                 <Route path="/photography" element={<Photography />}/>
                 <Route path="/journal" element={<Journal />}/>
+                <Route path="/journal/:slug" element={<JournalStory />}/>
                 <Route path="/guides" element={<Guides />}/>
                 <Route path="/contact" element={<Contact />}/>
 
