@@ -3,10 +3,19 @@ const mongoose = require('mongoose');
 
 // Define what a Project document should look like
 const projectSchema = new mongoose.Schema({
-    title: String,
-    category: String,
+    title: {
+        type: String,
+        required: true
+    },
+    category: {
+        type: String,
+        required: true
+    },
     description: String,
-    status: String
+    status: {
+        type: String,
+        enum: ['Draft', 'In Progress', 'Completed']
+    }
 });
 
 // Create the Project model using the project schema

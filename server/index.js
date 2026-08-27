@@ -21,6 +21,9 @@ const app = express();
 // Allow requests from the frontend
 app.use(cors());
 
+// Allow Express to read JSON data sent in request bodies
+app.use(express.json());
+
 // Send all /api/projects requests to the project router
 app.use('/api/projects', projectRoutes);
 
